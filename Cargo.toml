@@ -1,6 +1,6 @@
 [package]
 name = "companion-plugin-sdk"
-version = "0.5.0"
+version = "0.5.1"
 description = "Rust backend SDK for companion-tauri plugins"
 authors = ["Companion Lab"]
 license = "MIT"
